@@ -1,3 +1,10 @@
+"""Save the Oversalted Soup - writes the 97-word rescue plan to /output/entry.txt.
+
+Design: dilution first (3 cups out, 3 cups hot water in), frozen-broth
+jug so nothing is wasted, potato and peas for unsalted bulk, lemon and
+sugar to mellow perceived saltiness, repeat rule if still salty.
+Total about 13 minutes, inside the 20-minute guest window.
+"""
 import os
 
 PLAN = """1. Ladle 3 cups broth into a jug; freeze later as salty stock - nothing wasted.
