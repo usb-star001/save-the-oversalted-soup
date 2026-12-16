@@ -1,8 +1,8 @@
 # Save the Oversalted Soup
 
-[![make.fun bounty](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e/badge.svg?repo=usb-star001/save-the-oversalted-soup)](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e)
-[![make.fun entry](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e/entry-badge.svg?repo=usb-star001/save-the-oversalted-soup)](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e)
-[![make.fun rank](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e/rank-badge.svg?repo=usb-star001/save-the-oversalted-soup)](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e)
+[![make.fun · u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e](https://make.fun/badge/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e.svg)](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e)
+[![rank](https://make.fun/badge/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e/usb-star001/save-the-oversalted-soup/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e)
+[![reward](https://make.fun/badge/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e/usb-star001/save-the-oversalted-soup/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e)
 
 Entry for the make.fun bounty [Save the Oversalted Soup](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e).
 
